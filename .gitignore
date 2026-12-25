@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+organizer.log
+.venv/
+venv/
+.env
